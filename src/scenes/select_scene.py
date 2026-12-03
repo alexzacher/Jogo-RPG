@@ -95,7 +95,7 @@ class CharacterSelectScene(Scene):
         for y in range(0, h, 40):
             pygame.draw.line(surface, (24, 28, 42), (0, y), (w, y))
 
-        title = self._title_font.render("GRAVITY RPG", True, (244, 246, 255))
+        title = self._title_font.render("RPG", True, (244, 246, 255))
         subtitle = self._subtitle_font.render(
             "Escolha sua classe para enfrentar o Orc na arena (POO + Pygame)",
             True,

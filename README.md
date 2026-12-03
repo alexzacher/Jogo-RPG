@@ -1,6 +1,3 @@
-<img width="956" height="597" alt="Captura de tela 2026-12-03 172824" src="https://github.com/user-attachments/assets/c747630b-42ff-455a-b19e-802480d65790" />
-<img width="965" height="598" alt="Captura de tela 2026-12-03 172855" src="https://github.com/user-attachments/assets/f9f22cc5-f91d-4295-a896-1d6b593b57bc" />
-<img width="954" height="574" alt="Captura de tela 2026-12-03 172924" src="https://github.com/user-attachments/assets/21df2118-99ca-4dbb-8b6d-94a829c2e397" />
 
 # RPG — POO em Python + Pygame
 

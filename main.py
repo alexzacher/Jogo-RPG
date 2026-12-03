@@ -18,7 +18,7 @@ FPS = 60
 def main() -> None:
     pygame.init()
     screen = pygame.display.set_mode((WINDOW_WIDTH, WINDOW_HEIGHT))
-    pygame.display.set_caption("Gravity RPG - POO & Pygame")
+    pygame.display.set_caption("RPG - POO & Pygame")
     clock = pygame.time.Clock()
 
     assets_dir = Path(__file__).resolve().parent / "assets"
