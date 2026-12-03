@@ -1,3 +1,6 @@
+<img width="955" height="590" alt="Captura de tela 2026-12-03 174341" src="https://github.com/user-attachments/assets/def885ca-eaec-428e-9c3a-4f2980b0977e" />
+<img width="954" height="593" alt="Captura de tela 2026-12-03 174405" src="https://github.com/user-attachments/assets/a0b7a3c2-e916-4aa3-8b88-d3df9709c427" />
+<img width="955" height="599" alt="Captura de tela 2026-12-03 174448" src="https://github.com/user-attachments/assets/1a6fbb70-2a9a-4dda-ab5a-91e709b88065" />
 # RPG — POO em Python + Pygame
 
 Projeto de portfólio demonstrando **Programação Orientada a Objetos (POO)** em Python aplicada a um RPG de combate por turnos com interface gráfica em **Pygame** (`pygame-ce`) e suporte paralelo em **CLI** (`rich`).
