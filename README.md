@@ -1,8 +1,8 @@
-<img width="2560" height="1440" alt="Arma Reforger 12_10_2026 18_45_48" src="https://github.com/user-attachments/assets/75d5ee09-2db3-4d9c-a47e-1355b590bfd9" />
+<img width="956" height="597" alt="Captura de tela 2026-12-03 172824" src="https://github.com/user-attachments/assets/c747630b-42ff-455a-b19e-802480d65790" />
+<img width="965" height="598" alt="Captura de tela 2026-12-03 172855" src="https://github.com/user-attachments/assets/f9f22cc5-f91d-4295-a896-1d6b593b57bc" />
+<img width="954" height="574" alt="Captura de tela 2026-12-03 172924" src="https://github.com/user-attachments/assets/21df2118-99ca-4dbb-8b6d-94a829c2e397" />
 
-
-
-# Gravity RPG — POO em Python + Pygame
+# RPG — POO em Python + Pygame
 
 Projeto de portfólio demonstrando **Programação Orientada a Objetos (POO)** em Python aplicada a um RPG de combate por turnos com interface gráfica em **Pygame** (`pygame-ce`) e suporte paralelo em **CLI** (`rich`).
 
