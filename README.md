@@ -2,8 +2,9 @@
 
 Projeto de portfólio demonstrando **Programação Orientada a Objetos (POO)** em Python aplicada a um RPG de combate por turnos com interface gráfica em **Pygame** (`pygame-ce`) e suporte paralelo em **CLI** (`rich`).
 
-> Nota: Para desenvolver e rodas as ferramentas do Pygame foi utilizado AI.
-> Este jogo é basico e foi criado para treinar abilidades em Python (POO).
+> Nota: Para este desenvolvimento com a ferramenta **Pygame** foi utilizado AI.
+
+> Este é um jogo basico criado para treinar as habilidades em Python (POO).
 
 ## Conceitos e Boas Práticas Aplicadas
 
